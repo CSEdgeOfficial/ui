@@ -1,0 +1,21 @@
+.cs-container{width:min(1100px,100% - 2rem);margin:0 auto}
+.cs-section-title{font-size:1.25rem;margin-bottom:.75rem}
+
+.cs-btn{padding:.6rem 1rem;border-radius:.6rem;border:1px solid #2a3350;background:#111a2e;color:#fff;font-weight:600;cursor:pointer;transition:all .2s}
+.cs-btn:hover{filter:brightness(1.08)}
+
+.cs-card{background:#0f1628;border:1px solid #2a3350;border-radius:.8rem;padding:1rem}
+.cs-badge{display:inline-block;padding:.2rem .55rem;border-radius:999px;border:1px solid #2a3350;font-size:.8rem}
+
+.cs-input,.cs-textarea{width:100%;border:1px solid #2a3350;background:#0d1425;color:#eaf0ff;border-radius:.6rem;padding:.6rem .75rem}
+.cs-textarea{min-height:120px;resize:vertical}
+.cs-divider{border:0;border-top:1px solid #2a3350;margin:1rem 0}
+
+.cs-stat-card{border:1px solid #2a3350;background:#0f1628;border-radius:.8rem;padding:1rem}
+.cs-stat-label{font-size:.78rem;opacity:.75;text-transform:uppercase;letter-spacing:.06em}
+.cs-stat-value{font-size:1.35rem;font-weight:700;margin-top:.2rem}
+.cs-stat-helper{font-size:.85rem;opacity:.7;margin-top:.4rem}
+
+.cs-empty-state{border:1px dashed #2a3350;border-radius:.8rem;padding:1.25rem;text-align:center}
+.cs-empty-state h3{margin:0 0 .4rem}
+.cs-empty-state p{margin:0 0 .85rem;opacity:.8}

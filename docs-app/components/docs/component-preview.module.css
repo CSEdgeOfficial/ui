@@ -1,0 +1,219 @@
+.section {
+    margin-bottom: var(--space-16, 4rem);
+    scroll-margin-top: 80px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3, 0.75rem);
+    margin-bottom: var(--space-2, 0.5rem);
+    flex-wrap: wrap;
+}
+
+.title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0;
+    color: hsl(var(--foreground));
+}
+
+.badges {
+    display: flex;
+    gap: 0.4rem;
+}
+
+.badge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+    border: 1px solid hsl(var(--border));
+    color: hsl(var(--muted-foreground));
+    text-transform: uppercase;
+}
+
+.description {
+    font-size: 0.9rem;
+    color: hsl(var(--muted-foreground));
+    margin-bottom: var(--space-4, 1rem);
+    line-height: 1.6;
+}
+
+/* ── CLI block ─────────────────────────────────── */
+.cliBlock {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius, 0.5rem);
+    padding: 0.65rem 1rem;
+    font-family: 'Fira Code', 'Cascadia Code', monospace;
+    font-size: 0.85rem;
+    margin-bottom: var(--space-4, 1rem);
+}
+
+.cliPrompt {
+    color: hsl(var(--muted-foreground));
+    flex-shrink: 0;
+}
+
+.cliCommand {
+    flex: 1;
+    color: hsl(var(--foreground));
+}
+
+.cliCopy {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.65rem;
+    border-radius: 6px;
+    border: 1px solid hsl(var(--border));
+    background: hsl(var(--secondary));
+    color: hsl(var(--foreground));
+    cursor: pointer;
+    transition: all 0.15s;
+    font-family: inherit;
+    flex-shrink: 0;
+}
+
+.cliCopy:hover {
+    background: hsl(var(--foreground));
+    color: hsl(var(--background));
+    border-color: hsl(var(--foreground));
+}
+
+/* ── Preview container ─────────────────────────── */
+.previewContainer {
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius, 0.5rem);
+    overflow: hidden;
+}
+
+.previewTabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 1px solid hsl(var(--border));
+    background: hsl(var(--muted) / 0.4);
+    padding: 0 var(--space-2, 0.5rem);
+}
+
+.tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.6rem 1rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: hsl(var(--muted-foreground));
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+    background: transparent;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    transition: color 0.15s;
+}
+
+.tab:hover {
+    color: hsl(var(--foreground));
+}
+
+.tabActive {
+    color: hsl(var(--foreground));
+    border-bottom-color: hsl(var(--foreground));
+}
+
+/* ── Preview area ──────────────────────────────── */
+.previewArea {
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 2rem;
+    background: hsl(var(--background));
+    background-image: radial-gradient(hsl(var(--muted-foreground) / 0.15) 1px, transparent 0);
+    background-size: 28px 28px;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    /* Font customizer applies ONLY inside the preview sandbox */
+    font-family: var(--comp-preview-font, inherit);
+}
+
+.previewArea * {
+    font-family: var(--comp-preview-font, inherit);
+}
+
+/* ── Code view ─────────────────────────────────── */
+.codeWrapper {
+    position: relative;
+    background: hsl(222 47% 6%);
+}
+
+.codeToolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    background: hsl(222 47% 8%);
+}
+
+.codeLang {
+    font-size: 0.7rem;
+    font-family: monospace;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.35);
+    text-transform: uppercase;
+}
+
+.copyBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.7rem;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    transition: all 0.15s;
+    font-family: inherit;
+}
+
+.copyBtn:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.9);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.codeBlock {
+    margin: 0;
+    padding: 1.5rem;
+    font-size: 0.82rem;
+    color: #cdd6f4;
+    white-space: pre-wrap;
+    word-break: break-word;
+    line-height: 1.75;
+    text-align: left;
+    font-family: 'Fira Code', 'Cascadia Code', 'Courier New', monospace;
+    overflow-x: auto;
+    max-height: 480px;
+}
+
+/* syntax colours */
+.codeKeyword {
+    color: #cba6f7;
+}
+
+.codeString {
+    color: #a6e3a1;
+}
+
+.codeTagName {
+    color: #89dceb;
+}

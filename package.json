@@ -1,0 +1,48 @@
+{
+  "name": "@csedge-foundry/ui",
+  "version": "0.2.0",
+  "description": "Import-first portfolio template and UI devkit CLI for AI agents and developers",
+  "type": "module",
+  "bin": {
+    "csedge": "bin/csedge.mjs",
+    "ui": "bin/csedge.mjs"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "files": [
+    "bin",
+    "templates",
+    "templates/registry.json",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "node ./bin/csedge.mjs",
+    "list": "node ./bin/csedge.mjs list templates --no-banner",
+    "list:ui": "node ./bin/csedge.mjs list ui --no-banner",
+    "doctor": "node ./bin/csedge.mjs doctor",
+    "docs:dev": "npm --prefix ./docs-app run dev",
+    "docs:build": "npm --prefix ./docs-app run build",
+    "init:tmp": "cd ./tmp && node ../bin/csedge.mjs init --force --no-banner",
+    "test:add-template": "cd ./tmp && node ../bin/csedge.mjs add template minimal --force --no-banner",
+    "test:add-ui": "cd ./tmp && node ../bin/csedge.mjs add ui all --force --no-banner"
+  },
+  "keywords": [
+    "csedge",
+    "portfolio",
+    "ai",
+    "devkit",
+    "ui-library",
+    "shadcn-like",
+    "templates",
+    "cli",
+    "nextjs"
+  ],
+  "author": "CSEdge",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "bin/csedge.mjs"
+}

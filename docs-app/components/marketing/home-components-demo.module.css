@@ -1,0 +1,70 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.card {
+  min-height: 220px;
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 1.08rem;
+}
+
+.cardText {
+  margin: var(--space-3) 0 var(--space-4);
+  color: hsl(var(--muted-foreground));
+  line-height: 1.6;
+  font-size: 0.92rem;
+}
+
+.list {
+  margin: 0;
+  padding-left: 1rem;
+  color: hsl(var(--muted-foreground));
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.terminalCol {
+  grid-column: span 2;
+}
+
+.terminalLine {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #e5e7eb;
+}
+
+.terminalLineSuccess {
+  margin-top: var(--space-2);
+  color: #86efac;
+  font-size: 0.9rem;
+}
+
+.actionPanel {
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+  background: hsl(var(--card));
+  padding: var(--space-5);
+}
+
+.actionRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+}
+
+@media (max-width: 860px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .terminalCol {
+    grid-column: auto;
+  }
+}

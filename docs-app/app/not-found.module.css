@@ -1,0 +1,555 @@
+/* ── Root ── */
+.root {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: hsl(var(--background));
+    position: relative;
+    overflow: hidden;
+    padding: 2rem;
+}
+
+/* ── Grid background ── */
+.gridBg {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(hsl(var(--border) / 0.35) 1px, transparent 1px),
+        linear-gradient(90deg, hsl(var(--border) / 0.35) 1px, transparent 1px);
+    background-size: 40px 40px;
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 50%, black 30%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 50%, black 30%, transparent 100%);
+}
+
+/* ── Ambient orbs ── */
+.orb1,
+.orb2,
+.orb3 {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    pointer-events: none;
+}
+
+.orb1 {
+    width: 400px;
+    height: 400px;
+    background: hsl(var(--csedge-accent) / 0.12);
+    top: -100px;
+    right: -100px;
+    animation: driftOrb 8s ease-in-out infinite alternate;
+}
+
+.orb2 {
+    width: 350px;
+    height: 350px;
+    background: hsl(var(--csedge-accent) / 0.08);
+    bottom: -80px;
+    left: -80px;
+    animation: driftOrb 10s ease-in-out infinite alternate-reverse;
+}
+
+.orb3 {
+    width: 200px;
+    height: 200px;
+    background: hsl(var(--csedge-accent) / 0.06);
+    top: 50%;
+    left: 10%;
+    animation: driftOrb 6s ease-in-out infinite alternate;
+}
+
+@keyframes driftOrb {
+    from {
+        transform: translate(0, 0) scale(1);
+    }
+
+    to {
+        transform: translate(24px, 16px) scale(1.08);
+    }
+}
+
+/* ── Container ── */
+.container {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+    max-width: 680px;
+    width: 100%;
+}
+
+/* ── SVG wrapper ── */
+.svgWrapper {
+    width: 100%;
+    max-width: 560px;
+    animation: floatUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    opacity: 0;
+}
+
+.mainSvg {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+@keyframes floatUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ── Monitor animation ── */
+.monitor {
+    animation: monitorFadeIn 0.6s 0.2s ease-out forwards;
+    opacity: 0;
+}
+
+.screen {
+    animation: screenOn 0.8s 0.4s ease-out forwards;
+    opacity: 0;
+}
+
+@keyframes monitorFadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes screenOn {
+    0% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+/* ── Scan beam ── */
+.scanBeam {
+    animation: scanDown 3s 1s ease-in-out infinite;
+}
+
+@keyframes scanDown {
+    0% {
+        transform: translateY(0);
+        opacity: 0.6;
+    }
+
+    100% {
+        transform: translateY(155px);
+        opacity: 0;
+    }
+}
+
+/* ── Big "404" glitch ── */
+.bigText {
+    animation: glitch404 4s 0.8s ease-in-out infinite;
+}
+
+@keyframes glitch404 {
+
+    0%,
+    94%,
+    100% {
+        transform: translate(0, 0);
+        filter: url(#softGlow);
+    }
+
+    95% {
+        transform: translate(-4px, 2px);
+        filter: url(#softGlow) brightness(1.5);
+    }
+
+    97% {
+        transform: translate(4px, -2px);
+    }
+
+    98% {
+        transform: translate(0, 0);
+    }
+}
+
+/* ── Cursor blink ── */
+.cursor {
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+/* ── Error line type-on ── */
+.errorLine {
+    animation: typeIn 0.5s 1.2s ease-out forwards;
+    opacity: 0;
+}
+
+@keyframes typeIn {
+    to {
+        opacity: 0.8;
+    }
+}
+
+/* ── Monitor button dots ── */
+.btnDot {
+    animation: dotPulse 2s ease-in-out infinite;
+}
+
+@keyframes dotPulse {
+
+    0%,
+    100% {
+        opacity: 0.5;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+/* ── Floating particles ── */
+.particle {
+    animation: particleFloat 3s ease-in-out infinite alternate;
+}
+
+@keyframes particleFloat {
+    from {
+        transform: translateY(0);
+        opacity: 0.3;
+    }
+
+    to {
+        transform: translateY(-12px);
+        opacity: 0.8;
+    }
+}
+
+/* ── Orbit ring ── */
+.orbit {
+    animation: orbitSpin 12s linear infinite;
+    transform-origin: 301px 145px;
+}
+
+@keyframes orbitSpin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ── Corner brackets ── */
+.bracket {
+    animation: bracketPulse 3s ease-in-out infinite alternate;
+}
+
+@keyframes bracketPulse {
+    from {
+        opacity: 0.25;
+    }
+
+    to {
+        opacity: 0.7;
+    }
+}
+
+/* ── Glitch lines ── */
+.glitchLine {
+    animation: glitchFlash 4s ease-in-out infinite;
+}
+
+@keyframes glitchFlash {
+
+    0%,
+    88%,
+    100% {
+        opacity: 0;
+    }
+
+    89% {
+        opacity: 0.8;
+        stroke-dashoffset: 0;
+    }
+
+    92% {
+        opacity: 0.5;
+    }
+
+    94% {
+        opacity: 0;
+    }
+}
+
+/* ── Bit streams ── */
+.bitStream {
+    animation: streamFade 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes streamFade {
+    from {
+        opacity: 0.1;
+        transform: translateY(0);
+    }
+
+    to {
+        opacity: 0.4;
+        transform: translateY(-5px);
+    }
+}
+
+/* ── Content block ── */
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.25rem;
+    animation: contentIn 0.8s 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    opacity: 0;
+}
+
+@keyframes contentIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ── Badge ── */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 0.3rem 0.85rem;
+    border-radius: 999px;
+    background: hsl(var(--csedge-accent) / 0.1);
+    border: 1px solid hsl(var(--csedge-accent) / 0.25);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: hsl(var(--csedge-accent));
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.badgeDot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: hsl(var(--csedge-accent));
+    animation: dotPulse 1.5s ease-in-out infinite;
+}
+
+/* ── Heading ── */
+.heading {
+    font-size: clamp(2.2rem, 6vw, 3.5rem);
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    color: hsl(var(--foreground));
+    margin: 0;
+    line-height: 1.05;
+}
+
+.accent {
+    color: hsl(var(--csedge-accent));
+    position: relative;
+}
+
+/* ── Subtext ── */
+.subtext {
+    font-size: 1.05rem;
+    color: hsl(var(--muted-foreground));
+    line-height: 1.65;
+    max-width: 440px;
+    margin: 0;
+}
+
+/* ── Terminal ── */
+.terminal {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid hsl(var(--border));
+    background: hsl(var(--card));
+    box-shadow: 0 8px 32px hsl(var(--csedge-accent) / 0.08);
+}
+
+.terminalHeader {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 0.6rem 1rem;
+    background: hsl(var(--secondary) / 0.5);
+    border-bottom: 1px solid hsl(var(--border));
+}
+
+.termDot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    opacity: 0.85;
+}
+
+.termTitle {
+    font-size: 0.72rem;
+    color: hsl(var(--muted-foreground));
+    font-family: monospace;
+    margin-left: 6px;
+}
+
+.terminalBody {
+    padding: 0.85rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.termLine {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.termPrompt {
+    color: hsl(var(--csedge-accent));
+    font-family: monospace;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.termCmd {
+    font-family: monospace;
+    font-size: 0.82rem;
+    color: hsl(var(--foreground));
+}
+
+.termOutput {
+    font-family: monospace;
+    font-size: 0.82rem;
+    color: hsl(var(--muted-foreground));
+    padding-left: 1.25rem;
+}
+
+.termHighlight {
+    color: hsl(var(--csedge-accent));
+    font-weight: 600;
+}
+
+.termCursor {
+    display: inline-block;
+    width: 8px;
+    height: 16px;
+    background: hsl(var(--csedge-accent));
+    border-radius: 2px;
+    animation: blink 1s step-end infinite;
+}
+
+/* ── Action buttons ── */
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btnPrimary,
+.btnOutline,
+.btnGhost {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 0.6rem 1.3rem;
+    border-radius: var(--radius);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.btnPrimary {
+    background: hsl(var(--csedge-accent));
+    color: hsl(var(--csedge-accent-fg));
+    box-shadow: 0 0 20px hsl(var(--csedge-accent) / 0.3);
+}
+
+.btnPrimary:hover {
+    filter: brightness(1.1);
+    box-shadow: 0 0 32px hsl(var(--csedge-accent) / 0.5);
+    transform: translateY(-2px);
+}
+
+.btnOutline {
+    background: transparent;
+    color: hsl(var(--foreground));
+    border-color: hsl(var(--border));
+}
+
+.btnOutline:hover {
+    border-color: hsl(var(--csedge-accent));
+    color: hsl(var(--csedge-accent));
+    transform: translateY(-2px);
+}
+
+.btnGhost {
+    background: transparent;
+    color: hsl(var(--muted-foreground));
+}
+
+.btnGhost:hover {
+    color: hsl(var(--foreground));
+    background: hsl(var(--secondary) / 0.5);
+    transform: translateY(-2px);
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+    .svgWrapper {
+        max-width: 340px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btnPrimary,
+    .btnOutline,
+    .btnGhost {
+        justify-content: center;
+    }
+}

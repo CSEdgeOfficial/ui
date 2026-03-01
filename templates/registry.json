@@ -1,0 +1,184 @@
+{
+  "templates": [
+    {
+      "slug": "abstract-aura",
+      "title": "Abstract Aura",
+      "category": "creative",
+      "style": "creative",
+      "bestFor": ["designer", "freelancer"],
+      "tags": ["art", "gradient", "creative", "portfolio"],
+      "description": "Fluid abstract visuals for a modern creative identity."
+    },
+    {
+      "slug": "architect-pro",
+      "title": "Architect Pro",
+      "category": "professional",
+      "style": "modern",
+      "bestFor": ["founder", "consultant", "developer"],
+      "tags": ["business", "clean", "case-studies", "portfolio"],
+      "description": "Structured premium layout for leadership and consulting profiles."
+    },
+    {
+      "slug": "bento",
+      "title": "Bento",
+      "category": "developer",
+      "style": "modern",
+      "bestFor": ["developer", "founder"],
+      "tags": ["grid", "cards", "saas", "portfolio"],
+      "description": "Bento-style grid optimized for product and engineering showcases."
+    },
+    {
+      "slug": "creative-spark",
+      "title": "Creative Spark",
+      "category": "creative",
+      "style": "bold",
+      "bestFor": ["designer", "creator"],
+      "tags": ["colorful", "visual", "creative", "portfolio"],
+      "description": "Energetic template with strong visual storytelling sections."
+    },
+    {
+      "slug": "creative-studio",
+      "title": "Creative Studio",
+      "category": "creative",
+      "style": "modern",
+      "bestFor": ["designer", "agency"],
+      "tags": ["studio", "gallery", "branding", "portfolio"],
+      "description": "Agency-inspired studio look with portfolio-first hierarchy."
+    },
+    {
+      "slug": "executive",
+      "title": "Executive",
+      "category": "professional",
+      "style": "minimal",
+      "bestFor": ["founder", "executive", "consultant"],
+      "tags": ["leadership", "clean", "corporate", "portfolio"],
+      "description": "Minimal executive profile with authority-focused design."
+    },
+    {
+      "slug": "glassmorphism",
+      "title": "Glassmorphism",
+      "category": "creative",
+      "style": "modern",
+      "bestFor": ["developer", "designer"],
+      "tags": ["glass", "modern", "visual", "portfolio"],
+      "description": "Soft glass UI aesthetic for polished modern portfolio pages."
+    },
+    {
+      "slug": "holographic-glitch",
+      "title": "Holographic Glitch",
+      "category": "experimental",
+      "style": "bold",
+      "bestFor": ["developer", "creator"],
+      "tags": ["experimental", "cyber", "visual", "portfolio"],
+      "description": "Futuristic cyber-style layout for standout personal branding."
+    },
+    {
+      "slug": "industrial-mono",
+      "title": "Industrial Mono",
+      "category": "developer",
+      "style": "minimal",
+      "bestFor": ["developer", "engineer"],
+      "tags": ["monochrome", "terminal", "minimal", "portfolio"],
+      "description": "Industrial monochrome style built for technical portfolios."
+    },
+    {
+      "slug": "midnight-luxury",
+      "title": "Midnight Luxury",
+      "category": "premium",
+      "style": "bold",
+      "bestFor": ["founder", "consultant"],
+      "tags": ["luxury", "dark", "premium", "portfolio"],
+      "description": "High-contrast premium style with elegant dark palette."
+    },
+    {
+      "slug": "minimal",
+      "title": "Minimal",
+      "category": "universal",
+      "style": "minimal",
+      "bestFor": ["developer", "founder", "student", "freelancer"],
+      "tags": ["clean", "simple", "minimal", "portfolio"],
+      "description": "Clean and timeless minimal layout for broad use-cases."
+    },
+    {
+      "slug": "modern",
+      "title": "Modern",
+      "category": "universal",
+      "style": "modern",
+      "bestFor": ["developer", "founder", "designer"],
+      "tags": ["modern", "responsive", "professional", "portfolio"],
+      "description": "Balanced modern template with broad professional appeal."
+    },
+    {
+      "slug": "neo-brutalism",
+      "title": "Neo Brutalism",
+      "category": "experimental",
+      "style": "bold",
+      "bestFor": ["creator", "designer", "founder"],
+      "tags": ["bold", "brutalist", "edge", "portfolio"],
+      "description": "Sharp, punchy visual language for distinct brand identity."
+    },
+    {
+      "slug": "nordic-minimal",
+      "title": "Nordic Minimal",
+      "category": "professional",
+      "style": "minimal",
+      "bestFor": ["founder", "consultant", "designer"],
+      "tags": ["nordic", "minimal", "calm", "portfolio"],
+      "description": "Calm Scandinavian-inspired template with subtle elegance."
+    },
+    {
+      "slug": "resume",
+      "title": "Resume",
+      "category": "career",
+      "style": "minimal",
+      "bestFor": ["student", "job-seeker", "developer"],
+      "tags": ["resume", "cv", "career", "portfolio"],
+      "description": "Resume-forward layout optimized for hiring visibility."
+    },
+    {
+      "slug": "retro-cyberpunk",
+      "title": "Retro Cyberpunk",
+      "category": "experimental",
+      "style": "bold",
+      "bestFor": ["developer", "creator"],
+      "tags": ["retro", "cyberpunk", "neon", "portfolio"],
+      "description": "Retro neon aesthetic with high-energy cyberpunk styling."
+    },
+    {
+      "slug": "sketchbook",
+      "title": "Sketchbook",
+      "category": "creative",
+      "style": "creative",
+      "bestFor": ["designer", "illustrator", "creator"],
+      "tags": ["handmade", "creative", "visual", "portfolio"],
+      "description": "Sketch-like visual treatment for expressive design portfolios."
+    },
+    {
+      "slug": "tech-narrative",
+      "title": "Tech Narrative",
+      "category": "developer",
+      "style": "modern",
+      "bestFor": ["developer", "tech-lead", "founder"],
+      "tags": ["storytelling", "engineering", "case-study", "portfolio"],
+      "description": "Narrative-driven engineering portfolio for technical storytelling."
+    },
+    {
+      "slug": "terminal",
+      "title": "Terminal",
+      "category": "developer",
+      "style": "minimal",
+      "bestFor": ["developer", "open-source"],
+      "tags": ["terminal", "code", "developer", "portfolio"],
+      "description": "CLI-inspired interface for developer-first personal sites."
+    },
+    {
+      "slug": "vibrant-minimal",
+      "title": "Vibrant Minimal",
+      "category": "universal",
+      "style": "modern",
+      "bestFor": ["freelancer", "developer", "designer"],
+      "tags": ["minimal", "color", "modern", "portfolio"],
+      "description": "Minimal layout with lively accent palette and clean hierarchy."
+    }
+  ]
+}

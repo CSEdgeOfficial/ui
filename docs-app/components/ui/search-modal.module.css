@@ -1,0 +1,86 @@
+.dialog {
+    padding: 0;
+    width: 90%;
+    max-width: 500px;
+    margin: 10vh auto auto auto;
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius);
+    background: hsl(var(--background));
+    color: hsl(var(--foreground));
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+}
+
+.dialog::backdrop {
+    background: hsl(var(--background) / 0.8);
+    backdrop-filter: blur(4px);
+}
+
+.dialogContent {
+    display: flex;
+    flex-direction: column;
+}
+
+.searchHeader {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    border-bottom: 1px solid hsl(var(--border) / 0.5);
+    gap: 12px;
+}
+
+.searchInput {
+    flex: 1;
+    border: none;
+    background: transparent;
+    color: hsl(var(--foreground));
+    font-size: 1rem;
+    outline: none;
+    font-family: inherit;
+}
+
+.searchInput::placeholder {
+    color: hsl(var(--muted-foreground));
+}
+
+.closeBtn {
+    font-size: 10px;
+    padding: 4px 6px;
+    border-radius: 4px;
+    background: hsl(var(--muted));
+    border: 1px solid hsl(var(--border));
+    color: hsl(var(--muted-foreground));
+    cursor: pointer;
+    font-family: var(--font-jetbrains-mono);
+}
+
+.searchResults {
+    padding: 8px;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+.searchGroup {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: hsl(var(--muted-foreground));
+    padding: 12px 12px 4px 12px;
+}
+
+.searchItem {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-radius: 6px;
+    color: hsl(var(--foreground));
+    font-size: 0.875rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.searchItem:hover {
+    background: hsl(var(--accent));
+    color: hsl(var(--accent-foreground));
+}
